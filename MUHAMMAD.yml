@@ -1,0 +1,483 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: powershell.exe
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\Users\MUHAMMAD IQBAL TAMAM
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 120
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 30
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 2403
+    content: "\e[2J\e[m\e[HWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 14
+    content: "\e[25l\e[6;1H\e[?25h"
+  - delay: 721
+    content: 'PS C:\Users\MUHAMMAD IQBAL TAMAM> '
+  - delay: 46452
+    content: "\e[?25l"
+  - delay: 19
+    content: "& \e[36m\"C:\\Program Files\\MariaDB 12.0\\bin\\mysql.exe\"\e[m \e[90m-u\e[m root \e[90m-p\e[?25h"
+  - delay: 1243
+    content: "\e[m\r\n"
+  - delay: 92
+    content: 'Enter password: '
+  - delay: 3883
+    content: '*'
+  - delay: 138
+    content: '*'
+  - delay: 201
+    content: '*'
+  - delay: 83
+    content: '*'
+  - delay: 228
+    content: '*'
+  - delay: 604
+    content: '*'
+  - delay: 257
+    content: '*'
+  - delay: 248
+    content: '*'
+  - delay: 241
+    content: "\r\n"
+  - delay: 85
+    content: Welcome to the MariaDB monitor.  Commands end with ; or \g.
+  - delay: 25
+    content: "\r\nYour MariaDB connection id is 6\e[47X\r\nServer version: 12.0.2-MariaDB mariadb.org binary distribution\e[16X\r\n\e[78X\r\nCopyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.\e[10X\r\n\e[78X\r\nType 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\r\n\e[78X\r\nMariaDB [(none)]> \e[60X"
+  - delay: 209761
+    content: s
+  - delay: 86
+    content: h
+  - delay: 244
+    content: o
+  - delay: 189
+    content: w
+  - delay: 289
+    content: ' '
+  - delay: 488
+    content: d
+  - delay: 280
+    content: a
+  - delay: 69
+    content: t
+  - delay: 179
+    content: a
+  - delay: 188
+    content: b
+  - delay: 202
+    content: a
+  - delay: 203
+    content: s
+  - delay: 166
+    content: e
+  - delay: 188
+    content: s
+  - delay: 587
+    content: ':'
+  - delay: 619
+    content: "\b \b"
+  - delay: 228
+    content: l
+  - delay: 626
+    content: "\b \b"
+  - delay: 506
+    content: ;
+  - delay: 241
+    content: "\r\n"
+  - delay: 33
+    content: "\e[25l+--------------------+   \r\n| Database           |   \r\n+--------------------+   \r\n| information_schema |   \r\n| mysql              |   \r\n| orang_jomok        |   \r\n| performance_schema |   \r\n| sys                |   \r\n+--------------------+   \r\n5 rows in set (0.019 sec)\r\n\e[25X\r\nMariaDB [(none)]>        \e[28;19H\e[?25h"
+  - delay: 201866
+    content: d
+  - delay: 256
+    content: r
+  - delay: 785
+    content: o
+  - delay: 124
+    content: p
+  - delay: 244
+    content: ' '
+  - delay: 282
+    content: d
+  - delay: 581
+    content: a
+  - delay: 80
+    content: t
+  - delay: 161
+    content: a
+  - delay: 677
+    content: b
+  - delay: 106
+    content: a
+  - delay: 202
+    content: s
+  - delay: 195
+    content: e
+  - delay: 262
+    content: ' '
+  - delay: 1350
+    content: o
+  - delay: 119
+    content: r
+  - delay: 336
+    content: a
+  - delay: 199
+    content: 'n'
+  - delay: 255
+    content: g
+  - delay: 1089
+    content: _
+  - delay: 1118
+    content: j
+  - delay: 163
+    content: o
+  - delay: 241
+    content: m
+  - delay: 172
+    content: o
+  - delay: 262
+    content: k
+  - delay: 829
+    content: ;
+  - delay: 231
+    content: "\r\n"
+  - delay: 30
+    content: "Query OK, 0 rows affected (0.031 sec)\r\n"
+  - delay: 9
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 2962
+    content: s
+  - delay: 160
+    content: h
+  - delay: 230
+    content: o
+  - delay: 154
+    content: w
+  - delay: 161
+    content: ' '
+  - delay: 240
+    content: d
+  - delay: 227
+    content: a
+  - delay: 98
+    content: t
+  - delay: 143
+    content: a
+  - delay: 164
+    content: b
+  - delay: 105
+    content: a
+  - delay: 222
+    content: s
+  - delay: 531
+    content: e
+  - delay: 207
+    content: s
+  - delay: 1470
+    content: ;
+  - delay: 151
+    content: "\r\n+--------------------+\r\n| Database           |\r\n+--------------------+\r\n| information_schema |\r\n| mysql              |\r\n| performance_schema |\r\n| sys                |\r\n+--------------------+\r\n4 rows in set (0.001 sec)\r\n"
+  - delay: 19
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 2322
+    content: c
+  - delay: 358
+    content: r
+  - delay: 112
+    content: e
+  - delay: 228
+    content: a
+  - delay: 94
+    content: t
+  - delay: 161
+    content: e
+  - delay: 178
+    content: ' '
+  - delay: 347
+    content: d
+  - delay: 266
+    content: a
+  - delay: 121
+    content: t
+  - delay: 108
+    content: a
+  - delay: 206
+    content: b
+  - delay: 132
+    content: a
+  - delay: 212
+    content: s
+  - delay: 185
+    content: e
+  - delay: 270
+    content: s
+  - delay: 593
+    content: "\b \b"
+  - delay: 4911
+    content: ' '
+  - delay: 656
+    content: p
+  - delay: 115
+    content: e
+  - delay: 181
+    content: r
+  - delay: 80
+    content: p
+  - delay: 266
+    content: u
+  - delay: 141
+    content: s
+  - delay: 138
+    content: t
+  - delay: 173
+    content: a
+  - delay: 171
+    content: k
+  - delay: 150
+    content: a
+  - delay: 177
+    content: a
+  - delay: 140
+    content: 'n'
+  - delay: 2073
+    content: _
+  - delay: 1353
+    content: F
+  - delay: 238
+    content: A
+  - delay: 292
+    content: H
+  - delay: 1127
+    content: "\b \b"
+  - delay: 178
+    content: "\b \b"
+  - delay: 576
+    content: "\b \b"
+  - delay: 466
+    content: f
+  - delay: 105
+    content: a
+  - delay: 143
+    content: h
+  - delay: 1261
+    content: ;
+  - delay: 675
+    content: "\r\nQuery OK, 1 row affected (0.003 sec)\r\n"
+  - delay: 12
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 74020
+    content: s
+  - delay: 470
+    content: h
+  - delay: 167
+    content: o
+  - delay: 183
+    content: w
+  - delay: 232
+    content: ' '
+  - delay: 230
+    content: d
+  - delay: 289
+    content: a
+  - delay: 139
+    content: t
+  - delay: 130
+    content: a
+  - delay: 147
+    content: b
+  - delay: 125
+    content: a
+  - delay: 201
+    content: s
+  - delay: 248
+    content: e
+  - delay: 334
+    content: s
+  - delay: 1027
+    content: ;
+  - delay: 562
+    content: "\r\n+--------------------+\r\n| Database           |\r\n+--------------------+\r\n| information_schema |\r\n| mysql              |\r\n| performance_schema |\r\n| perpustakaan_fah   |\r\n| sys                |\r\n+--------------------+\r\n5 rows in set (0.002 sec)\r\n"
+  - delay: 10
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 2769
+    content: u
+  - delay: 69
+    content: s
+  - delay: 217
+    content: e
+  - delay: 189
+    content: ' '
+  - delay: 1431
+    content: p
+  - delay: 85
+    content: e
+  - delay: 183
+    content: r
+  - delay: 122
+    content: p
+  - delay: 684
+    content: u
+  - delay: 105
+    content: s
+  - delay: 145
+    content: t
+  - delay: 176
+    content: a
+  - delay: 190
+    content: k
+  - delay: 143
+    content: a
+  - delay: 157
+    content: a
+  - delay: 121
+    content: 'n'
+  - delay: 1267
+    content: _
+  - delay: 927
+    content: f
+  - delay: 135
+    content: a
+  - delay: 123
+    content: h
+  - delay: 1201
+    content: ;
+  - delay: 191
+    content: "\r\nDatabase changed"
+  - delay: 29
+    content: "\r\nMariaDB [perpustakaan_fah]>\e[1C"
+  - delay: 812675
+    content: e
+  - delay: 373
+    content: x
+  - delay: 193
+    content: i
+  - delay: 181
+    content: t
+  - delay: 382
+    content: "\r\nBye"
+  - delay: 22
+    content: "\r\n"
+  - delay: 51
+    content: 'PS C:\Users\MUHAMMAD IQBAL TAMAM> '
+  - delay: 55815
+    content: "\e[?25l"
+  - delay: 23
+    content: "\e[93me\e[?25h"
+  - delay: 416
+    content: "\e[m\e[?25l"
+  - delay: 23
+    content: "\e[93m\bex\e[?25h"
+  - delay: 180
+    content: "\e[m\e[?25l"
+  - delay: 21
+    content: "\e[93m\e[30;35Hexi\e[?25h"
+  - delay: 183
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[92m\e[30;35Hexit\e[?25h"
+  - delay: 2058
+    content: "\e[25l\e[m\e[H| Database           |\e[K\r\n+--------------------+\e[K\r\n| information_schema |\e[K\r\n| mysql              |\e[K\r\n| performance_schema |\e[K\r\n| sys                |\e[K\r\n+--------------------+\e[K\r\n4 rows in set (0.001 sec)\e[K\r\n\e[K\r\nMariaDB [(none)]> create database perpustakaan_fah;\e[K\r\nQuery OK, 1 row affected (0.003 sec)\e[K\r\n\e[K\r\nMariaDB [(none)]> show databases;\e[K\r\n+--------------------+\e[K\r\n| Database           |\e[K\r\n+--------------------+\e[K\r\n| information_schema |\e[K\r\n| mysql              |\e[K\r\n| performance_schema |\e[K\r\n| perpustakaan_fah   |\e[K\r\n| sys                |\e[K\r\n+--------------------+\e[K\r\n5 rows in set (0.002 sec)\e[K\r\n\e[K\r\nMariaDB [(none)]> use perpustakaan_fah;\e[K\r\nDatabase changed\e[K\r\nMariaDB [perpustakaan_fah]> exit\e[K\r\nBye\e[K\r\nPS C:\\Users\\MUHAMMAD IQBAL TAMAM> \e[92mexit\e[m\e[K\r\n\e[K\e[38C\e[?25h"
+  - delay: 13
+    content: "\r"
